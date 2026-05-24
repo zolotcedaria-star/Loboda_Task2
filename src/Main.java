@@ -1,7 +1,4 @@
 public class Main {
-    public Main() {
-    }
-
     public static void main(String[] args) {
         int startBalance = 100;
         int updateBalance = 1100;
@@ -11,6 +8,7 @@ public class Main {
         }
 
         int finalBalance = startBalance + updateBalance + bonus;
-        System.out.println(finalBalance);
+        System.out.println("Начисленный бонус: " + bonus + " руб.");
+        System.out.println("Итоговый баланс: " + finalBalance + " руб.");
     }
 }
